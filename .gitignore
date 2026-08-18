@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+output/
+visual-audit/
+playwright-report/
+test-results/
+.playwright-cli/
+*.tgz
+*.zip
+.vercel/
+.DS_Store
+*.log
+.env*
+!.env.example
