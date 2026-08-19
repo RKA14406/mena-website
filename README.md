@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> | <a href="README_CN.md">简体中文</a>
+  <a href="README.md">English</a> | <a href="README_AR.md">العربية</a>
 </p>
 
 Real mission photography, responsive interaction, and deliberate English/Arabic layouts replace generic space-site templates with a public record that feels distinctly MENA.
