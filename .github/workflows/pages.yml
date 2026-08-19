@@ -40,10 +40,8 @@ jobs:
       - name: Build website
         env:
           VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          VITE_USE_HASH_ROUTER: 'true'
         run: npm run build
-
-      - name: Add single-page application fallback
-        run: cp dist/index.html dist/404.html
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v4

@@ -1,5 +1,7 @@
 import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import { useSiteContext } from '../components/SiteLayout';
+import { scrollToSection } from '../lib/scrollToSection';
 import { useDocumentTitle } from '../lib/useDocumentTitle';
 
 import Hero from '../components/Hero';
@@ -23,12 +25,21 @@ import Contact from '../components/Contact';
  */
 export default function HomePage() {
   const { isArabic, isLightMode, setActiveSection } = useSiteContext();
+  const location = useLocation();
   useDocumentTitle(
     isArabic ? 'مِنا | محاكاة المريخ في وادي رم' : 'MENA | Simulating Mars in Wadi Rum',
     isArabic
       ? 'بعثات محاكاة وأبحاث فضائية وبرامج تطبيقية للشباب من قلب وادي رم.'
       : 'Analog missions, space research, and hands-on youth programs from Wadi Rum, Jordan.',
   );
+
+  useEffect(() => {
+    const sectionId = location.hash.replace(/^#/, '');
+    if (!sectionId) return;
+
+    const frame = requestAnimationFrame(() => scrollToSection(sectionId));
+    return () => cancelAnimationFrame(frame);
+  }, [location.hash]);
 
   // Monitor active scrolled section using an IntersectionObserver (moved verbatim from
   // App.tsx). Lives here so it (re)attaches whenever the homepage is actually mounted.
