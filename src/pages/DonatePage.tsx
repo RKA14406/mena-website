@@ -110,7 +110,7 @@ export default function DonatePage() {
 
           <div className="donate-hero__photo relative min-h-[46svh] overflow-hidden sm:min-h-[56svh] lg:min-h-full">
             <img
-              src="/images/events/analog-mission-2025/analog-eva-flag.jpg"
+              src="images/events/analog-mission-2025/analog-eva-flag.jpg"
               alt={isArabic ? 'رائد محاكاة فضائية يحمل العلم الأردني في وادي رم' : 'Analog astronaut with the Jordanian flag in Wadi Rum'}
               width="1080"
               height="1350"

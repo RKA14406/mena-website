@@ -8,7 +8,8 @@ interface EventsSpotlightProps {
   isArabic: boolean;
 }
 
-const assetPath = (path: string) => (path.startsWith('/') ? path : `/${path}`);
+const assetPath = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 
 function localized(value: { en: string; ar?: string } | undefined, isArabic: boolean) {
   if (!value) return '';

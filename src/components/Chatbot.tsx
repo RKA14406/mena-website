@@ -51,7 +51,7 @@ export default function Chatbot({ isArabic }: ChatbotProps) {
   // Load knowledge base
   useEffect(() => {
     if (isOpen && !kb) {
-      fetch('/mena_kb.txt')
+      fetch(`${import.meta.env.BASE_URL}mena_kb.txt`)
         .then((res) => {
           if (!res.ok) throw new Error('Failed to load KB');
           return res.text();

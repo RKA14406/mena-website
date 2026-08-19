@@ -29,7 +29,7 @@ export default function Partners({ isArabic }: PartnersProps) {
               <ScrollReveal key={partner.id} variant="fade-up" delay={(index % 5) * 0.04} className="partner-mark">
                 <div role="listitem" className="grid h-full w-full place-items-center">
                   <img
-                    src={`/${partner.logo.src}`}
+                    src={`${import.meta.env.BASE_URL}${partner.logo.src.replace(/^\/+/, '')}`}
                     alt={alt}
                     width={partner.logo.width}
                     height={partner.logo.height}

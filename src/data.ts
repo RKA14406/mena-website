@@ -17,8 +17,8 @@ import { TeamDepartment } from './types';
  */
 
 export const IMAGES = {
-  heroLight: '/images/hero/mena-hero-light.webp',
-  heroDark: '/images/hero/mena-hero-dark.webp',
+  heroLight: 'images/hero/mena-hero-light.webp',
+  heroDark: 'images/hero/mena-hero-dark.webp',
 };
 
 /**

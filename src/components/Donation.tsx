@@ -29,7 +29,7 @@ export default function Donation({ isArabic }: DonationProps) {
 
           <div className="relative min-h-[330px] overflow-hidden lg:min-h-full">
             <img
-              src="/images/events/analog-mission-2025/analog-habitat-group.jpg"
+              src="images/events/analog-mission-2025/analog-habitat-group.jpg"
               alt={isArabic ? 'مشاركون أمام موئل بعثة المحاكاة في وادي رم' : 'Participants outside the analog mission habitat in Wadi Rum'}
               width="1080"
               height="1350"
